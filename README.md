@@ -24,3 +24,6 @@ Projeto de interface de dashboard moderno criado com HTML e CSS puro. O layout Ã
 - HTML5
 - CSS3
 
+## Deploy
+
+https://viniciusbfonseca.github.io/DASHBOARD-MODERNO/
