@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+html,
+body {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--cor-fundo);
+}
+
+
+body {
+    max-width: 90rem;
+    font-family: "Hanken Grotesk", sans-serif;
+    width: 100%;
+}
+
+.conteudo {
+    display: flex;
+    
+}
+
+
+.dashboard {
+    width: 21.875rem;
+    min-height: 21.875rem;
+    z-index: 2;
+    box-shadow: 0 0.25rem 1rem 0 rgba(0,0,0,0.04);
+    position: absolute;
+}
+
+p {
+    font-size: 1.1rem;
+}
+
+.resultados,
+h1 {
+    color: var(--titulo);
+    margin-top: 1.25rem;
+
+}
+
+div.resultado-numero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    width: 9.375rem;
+    height: 9.375rem;
+    background: linear-gradient(to bottom,
+            hsla(256, 72%, 46%, 1),
+            hsla(256, 72%, 46%, 0));
+    color: white;
+    font-weight: bold;
+
+}
+
+.resultado-numero h2 {
+    font-size: 2.8125rem;
+}
+
+.resultado-numero p {
+    font-size: 0.625rem;
+    color: var(--titulo);
+}
+
+.resultado-titulo {
+    color: #FFFFFF;
+}
+
+.resultado-texto {
+    padding: 5% 10%;
+    display: flex;
+    text-align: center;
+
+}
+
+
+.resultados,
+.resultado-descricao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.25rem;
+    background-color: var(--cor-fundo-resultado);
+    border-radius: 1.5625rem;
+   
+
+}
+
+/* ------------------------------------------------------------- */
+
+
+.sumario {
+    background-color: #FFFFFF;
+    border-radius: 1.25rem;
+    width: 21.875rem;
+    height: 24.0625rem;
+    box-shadow: 0 0.25rem 1rem 0 rgba(0,0,0,0.04);
+    margin-top: 1.25rem;
+    margin-left: 20.1875rem;
+
+}
+
+.sumario-titulo {
+    padding-top: 0.625rem;
+    padding-left: 3.4375rem;
+    font-size: 0.938rem;
+}
+
+.score-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.9375rem 2.5rem;
+    margin: 0.625rem 2.5rem;
+    border-radius: 0.625rem;
+
+}
+
+.score-etiqueta {
+    display: flex;
+    gap: 0.625rem;
+}
+
+
+.reaction {
+    background-color: var(--vermelho-claro);
+}
+
+.memory {
+    background-color: var(--amarelo-laranjado);
+}
+
+.verbal {
+    background-color: var(--verde-azulado);
+}
+
+.visual {
+    background-color: var(--azul-cobalto);
+}
+
+.texto-resultado, .numerico-resultado {
+    font-size: 0.9375rem;
+}
+
+.reaction-texto {
+    color: hsl(0, 100%, 67%);
+}
+
+.memory-texto {
+    color: hsl(39, 100%, 56%);
+}
+
+.verbal-texto {
+    color: hsl(166, 100%, 37%);
+}
+
+.visual-texto {
+    color: hsl(234, 85%, 45%);
+}
+
+.total {
+    color: hsl(0, 0%, 70%);
+}
+
+.botao-continue {
+    border-radius: 1.25rem;
+    border: 1px solid transparent;
+    padding: 0.625rem 5rem;
+    font-size: 0.6875rem;
+    background-color: var(--azul-cinza-escuro);
+    color: #FFFFFF;
+
+    display: block;
+    margin: 1.25rem auto;
+
+    margin-top: 30px;
+    
+}
+
+.botao-continue:hover {
+    background-color: var(--cor-fundo-resultado);
+}
+
+
+@media (max-width: 768px) {
+    .dashboard {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .dashboard {
+        position: static;
+        margin-bottom: 1.25rem;
+        margin-top: -5.75rem;
+    }
+
+    .sumario {
+        margin-left: 0;
+        margin-top: -3.563rem;
+        padding-top: 2.313rem;
+    }
+
+    .resultado-texto {
+        font-size: 0.938rem;
+        margin: 0.625rem;
+        margin-top: -0.813rem;
+    }
+
+    .resultados {
+        font-size: 0.625rem;
+    }
+
+    .resultados, h1 {
+        margin-top: 1.563rem;
+    }
+
+    .resultado-titulo {
+        font-size: 1.5rem;
+    }
+
+    .conteudo {
+        margin-top: 5.625rem;
+        height: 100%;
+        max-width: 100%;
+    }
+   
+}

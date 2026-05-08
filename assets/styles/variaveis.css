@@ -1,0 +1,12 @@
+
+
+:root {
+    --cor-fundo: hsl(221, 100%, 96%);
+    --titulo: hsl(241, 100%, 89%);
+    --cor-fundo-resultado: hsl(252, 100%, 67%);
+    --vermelho-claro: hsl(0, 100%, 98%);
+    --amarelo-laranjado: hsl(39, 100%, 98%);
+    --verde-azulado: hsl(166, 100%, 98%);
+    --azul-cobalto: hsl(234, 85%, 98%);
+    --azul-cinza-escuro: hsl(224, 30%, 27%);
+}
